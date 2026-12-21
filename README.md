@@ -15,6 +15,7 @@
 
 - 🏭 Building an **industrial maintenance SaaS** and **IIoT predictive maintenance** systems at Ativus.
 - ☁️ Focused on **Edge-to-Cloud architectures**, **multi-tenant backends**, **SCADA/PLC integrations** and **real-time telemetry**.
+- 🤖 Integrating **AI agents** and **LLM-powered features** into production platforms.
 - 🎓 B.Eng. in **Control & Automation Engineering** (UFPE) and B.Sc. in **Biological Sciences** with a focus on **Bioinformatics**.
 - 📍 Based in **Recife, Brazil** · 📫 [rodrigo.rsilva2@ufpe.br](mailto:rodrigo.rsilva2@ufpe.br)
 
@@ -30,8 +31,16 @@
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![React Native](https://img.shields.io/badge/React%20Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Expo](https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
+
+**AI Integration**
+
+![AI Agents](https://img.shields.io/badge/AI%20Agents-412991?style=for-the-badge)
+![LLM APIs](https://img.shields.io/badge/LLM%20APIs-191919?style=for-the-badge)
+![AI Image Generation](https://img.shields.io/badge/AI%20Image%20Generation-0B7285?style=for-the-badge)
 
 **Databases & Messaging**
 
