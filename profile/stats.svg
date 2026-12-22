@@ -3,7 +3,7 @@
 <text x="25" y="35" font-size="18" font-weight="600" fill="#58a6ff">GitHub Stats (incl. private work)</text>
 <circle cx="31" cy="65" r="4" fill="#7ee787"/>
 <text x="45" y="70" font-size="14" fill="#c9d1d9">Total commits:</text>
-<text x="395" y="70" font-size="14" font-weight="700" fill="#c9d1d9" text-anchor="end">1,380</text>
+<text x="395" y="70" font-size="14" font-weight="700" fill="#c9d1d9" text-anchor="end">1,381</text>
 <circle cx="31" cy="91" r="4" fill="#7ee787"/>
 <text x="45" y="96" font-size="14" fill="#c9d1d9">Contributions in the last year:</text>
 <text x="395" y="96" font-size="14" font-weight="700" fill="#c9d1d9" text-anchor="end">687</text>
