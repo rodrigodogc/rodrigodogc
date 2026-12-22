@@ -70,8 +70,8 @@
 ### GitHub Activity
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=rodrigodogc&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117" alt="Rodrigo's GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rodrigodogc&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117" alt="Top languages" />
+  <img height="165" src="./profile/stats.svg" alt="GitHub stats, including private and organization repositories" />
+  <img height="165" src="./profile/languages.svg" alt="Most used languages, including private repositories" />
 </p>
 
 ---
